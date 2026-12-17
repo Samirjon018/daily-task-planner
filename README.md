@@ -11,7 +11,7 @@ A clean, fast, and responsive daily task list web app (**“Mening bir kunlik is
 
 ## 🖼️ Preview
 
-Place your app screenshot or short GIF inside the `assets/` folder (for example, `assets/todo-preview.png`) and update the path if needed:
+Place your app screenshot or short GIF inside the `assets/` folder (for example, `assets/web.png`) and update the path if needed:
 
 ![Daily Task List Preview](./assets/web.png)
 
@@ -34,7 +34,7 @@ Place your app screenshot or short GIF inside the `assets/` folder (for example,
 ```text
 daily-todo-app/
 ├── assets/
-│   └── todo-preview.png         # Screenshot or preview image for README
+│   └── web.png                  # Screenshot or preview image for README
 ├── index.html                   # Main markup and task list structure
 ├── style.css                    # Styling, layout, completed states, and responsiveness
 ├── script.js                    # Task creation, toggling, deletion, and DOM logic
