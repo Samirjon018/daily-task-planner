@@ -69,7 +69,7 @@ ul li::before {
   height: 24px;
   width: 24px;
   border-radius: 50%;
-  background-image: url(image/xoli.jpg);
+  background-image: url(assets/xoli.jpg);
   background-size: cover;
   background-position: center;
   top: 12px;
@@ -80,7 +80,7 @@ ul li.checked {
   text-decoration: line-through;
 }
 ul li.checked::before {
-  background-image: url(image/ptichka.jpg);
+  background-image: url(assets/ptichka.jpg);
 }
 ul li span {
   position: absolute;
