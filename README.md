@@ -29,6 +29,9 @@ Place your app screenshot or short GIF inside the `assets/` folder (for example,
 
 ---
 
+## live demo
+- **https://daily-task-planer.vercel.app/**
+
 ## 📁 Project Structure
 
 ```text
