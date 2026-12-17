@@ -13,7 +13,7 @@ A clean, fast, and responsive daily task list web app (**“Mening bir kunlik is
 
 Place your app screenshot or short GIF inside the `assets/` folder (for example, `assets/todo-preview.png`) and update the path if needed:
 
-![Daily Task List Preview]()
+![Daily Task List Preview](./assets/web.png)
 
 ---
 
